@@ -1,0 +1,10 @@
+C:\Users\UCC20324\source\repos\Semana08-Teoria\Semana08-Teoria\bin\Debug\Semana08-Teoria.exe.config
+C:\Users\UCC20324\source\repos\Semana08-Teoria\Semana08-Teoria\bin\Debug\Semana08-Teoria.exe
+C:\Users\UCC20324\source\repos\Semana08-Teoria\Semana08-Teoria\bin\Debug\Semana08-Teoria.pdb
+C:\Users\UCC20324\source\repos\Semana08-Teoria\Semana08-Teoria\bin\Debug\Clases.dll
+C:\Users\UCC20324\source\repos\Semana08-Teoria\Semana08-Teoria\bin\Debug\Clases.pdb
+C:\Users\UCC20324\source\repos\Semana08-Teoria\Semana08-Teoria\obj\Debug\Semana08-Teoria.csproj.AssemblyReference.cache
+C:\Users\UCC20324\source\repos\Semana08-Teoria\Semana08-Teoria\obj\Debug\Semana08-Teoria.csproj.CoreCompileInputs.cache
+C:\Users\UCC20324\source\repos\Semana08-Teoria\Semana08-Teoria\obj\Debug\Semana08.B91FE33A.Up2Date
+C:\Users\UCC20324\source\repos\Semana08-Teoria\Semana08-Teoria\obj\Debug\Semana08-Teoria.exe
+C:\Users\UCC20324\source\repos\Semana08-Teoria\Semana08-Teoria\obj\Debug\Semana08-Teoria.pdb
